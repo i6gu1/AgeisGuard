@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=AegisGuard
+GenericName=Content Blocker
+Comment=System-wide website and content blocker with enforced timers
+Exec=aegisguard
+Icon=aegisguard
+Terminal=false
+Categories=System;Security;Utility;
+Keywords=blocker;focus;parental;hosts;shield;

@@ -1,0 +1,15 @@
+Package: aegisguard
+Version: @VERSION@
+Section: admin
+Priority: optional
+Architecture: @ARCH@
+Depends: libc6 (>= 2.34), libstdc++6 (>= 12), libsqlite3-0 (>= 3.37), libx11-6, libfreetype6, libharfbuzz0b, fonts-dejavu-core, fonts-noto-core, adduser
+Recommends: nftables
+Installed-Size: @SIZE@
+Maintainer: AegisGuard <aegisguard@localhost>
+Description: System-wide website and content blocker with enforced timers
+ AegisGuard blocks websites system-wide through the hosts file and enforces
+ SafeSearch / adult-content filtering. Timed blocks cannot be undone before
+ the timer expires, and blocks stay active even after the package is removed.
+ .
+ Includes a background daemon (systemd), an X11 GUI and a CLI (aegisctl).

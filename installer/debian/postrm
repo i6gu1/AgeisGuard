@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+if [ -d /run/systemd/system ]; then
+    systemctl daemon-reload >/dev/null 2>&1 || true
+fi
+
+# Note: on purpose we do NOT touch /etc/hosts here. AegisGuard blocks are
+# designed to survive package removal. Use `aegisctl cleanup --force --yes`
+# (or edit /etc/hosts manually) to remove them.
+
+if [ "$1" = "purge" ]; then
+    rm -rf /var/lib/aegisguard
+    rm -rf /etc/aegisguard
+fi
+
+exit 0

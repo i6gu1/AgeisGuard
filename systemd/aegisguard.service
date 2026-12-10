@@ -1,0 +1,17 @@
+[Unit]
+Description=AegisGuard content blocking daemon
+Documentation=file:///usr/share/doc/aegisguard/README.md
+After=local-fs.target network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/sbin/aegisguardd --foreground
+Restart=on-failure
+RestartSec=2
+RuntimeDirectory=aegisguard
+RuntimeDirectoryMode=0755
+StateDirectory=aegisguard
+StateDirectoryMode=0755
+
+[Install]
+WantedBy=multi-user.target

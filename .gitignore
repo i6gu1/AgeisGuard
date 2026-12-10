@@ -1,0 +1,13 @@
+# Build output
+build/
+dist/
+*.deb
+*.o
+*.a
+
+# Internal design document (not published)
+AegisGuard_Architecture_and_Guide.md
+
+# Editor/OS noise
+.DS_Store
+*~

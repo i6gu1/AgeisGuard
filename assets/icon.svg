@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" rx="48" fill="url(#bg)"/>
+  <!-- Hexagonal shield -->
+  <polygon points="128,28 214,78 214,178 128,228 42,178 42,78" fill="url(#shield)" opacity="0.95"/>
+  <polygon points="128,44 200,86 200,170 128,212 56,170 56,86" fill="#0F172A" opacity="0.35"/>
+  <!-- Padlock -->
+  <rect x="104" y="118" width="48" height="40" rx="6" fill="#FFFFFF"/>
+  <path d="M112 118 v-8 a16 16 0 0 1 32 0 v8" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+  <circle cx="128" cy="134" r="5" fill="#0F172A"/>
+  <rect x="125" y="136" width="6" height="12" fill="#0F172A"/>
+  <!-- Network block slash -->
+  <line x1="88" y1="96" x2="168" y2="176" stroke="#EF4444" stroke-width="8" stroke-linecap="round"/>
+</svg>
