@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AegisGuard</string>
+    <string name="tagline">System-wide content shield</string>
+
+    <string name="status_running">Protection is running</string>
+    <string name="status_stopped">Protection is stopped</string>
+    <string name="start_protection">Start protection</string>
+    <string name="stop_protection">Stop protection</string>
+
+    <string name="block_site_title">Block a website</string>
+    <string name="domain_hint">example.com or a link</string>
+    <string name="block_now">Block now</string>
+    <string name="duration_hint">Duration</string>
+    <string name="active_blocks">Blocked sites</string>
+    <string name="no_blocks">No active blocks</string>
+
+    <string name="safe_filters">Safe filters</string>
+    <string name="adult_shield">Adult content shield</string>
+    <string name="safesearch_enforce">Enforce SafeSearch</string>
+
+    <string name="permanent">Permanent</string>
+    <string name="expired">Expired</string>
+    <string name="locked">Locked</string>
+    <string name="remove">Remove</string>
+    <string name="remaining_fmt">%1$s left</string>
+
+    <string name="made_by">Made by the L House</string>
+    <string name="invalid_domain">Invalid domain</string>
+    <string name="blocked_toast">Blocked %1$s</string>
+    <string name="unblock_refused">This block is locked by an active timer</string>
+    <string name="start_vpn_hint">Start protection first so the block takes effect</string>
+    <string name="notif_running">Protection is running in the background</string>
+
+    <string-array name="durations">
+        <item>Permanent</item>
+        <item>1 hour</item>
+        <item>4 hours</item>
+        <item>24 hours</item>
+        <item>7 days</item>
+    </string-array>
+</resources>

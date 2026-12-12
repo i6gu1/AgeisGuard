@@ -93,6 +93,27 @@ aegisctl adult on                     # درع المحتوى الإباحي + �
 aegisctl list                         # المواقع المحظورة
 ```
 
+## أندرويد
+
+تطبيق أندرويد بنفس المفهوم موجود في مجلد `android/`. على أندرويد لا يمكن تعديل ملف `hosts` دون root، لذلك يستخدم التطبيق **`VpnService` محلياً** يعترض استعلامات DNS فقط (دون تمرير بقية الترافيك):
+
+- حظر المواقع المحددة مع **مؤقتات مقفلة** لا تُزال قبل انتهائها.
+- **درع المحتوى الإباحي** بقائمة النطاقات المدمجة نفسها.
+- **فرض البحث الآمن** على Google و Bing و YouTube.
+- واجهة عربية أصلية (RTL) مع دعم الإنجليزية.
+- استمرار الحماية بعد إعادة تشغيل الجهاز عند بقاء إذن VPN ساريًا.
+
+البناء (بدون Gradle، عبر أدوات SDK):
+
+```sh
+cd android
+./build.sh
+```
+
+الناتج `android/dist/aegisguard-android.apk`، ويُثبَّت عبر `adb install` أو بنقل الملف إلى الهاتف.
+
+> **حدود معروفة:** يحتاج التطبيق إذن VPN (تظهر شاشته عند أول تشغيل)، ولا يستطيع منع التطبيقات التي تتجاوز DNS بخوادمها الخاصة (DoH مدمج) أو الاتصال بعناوين IP مباشرة - وهي نفس حدود نهج ملف hosts على سطح المكتب. كما يمكن للمستخدم دائماً إيقاف VPN من إعدادات أندرويد.
+
 ## الاستمرارية وإزالة التثبيت
 
 إزالة الحزمة **لا** تزيل الحظر — هذا مقصود. للتنظيف الكامل:
@@ -165,6 +186,27 @@ aegisctl firewall on               # block DoH/DoT resolvers (nftables)
 - SafeSearch is enforced by pointing Google/Bing/YouTube at their official safe-search VIPs, with the IPv6 records null-routed.
 - Timed blocks are stored with an expiry timestamp; the daemon refuses to remove them early.
 - The daemon watches the hosts file and restores the section if it is modified.
+
+## Android
+
+An Android app with the same concept lives in `android/`. Android does not allow editing `/etc/hosts` without root, so the app uses a **local `VpnService`** that intercepts DNS queries only (all other traffic is untouched):
+
+- Blocks user-defined domains with **locked timers** that cannot be removed before expiry.
+- **Adult content shield** using the same bundled domain list.
+- **SafeSearch enforcement** for Google, Bing and YouTube.
+- Native Arabic (RTL) UI with English support.
+- Protection resumes after reboot while VPN consent remains valid.
+
+Build (no Gradle needed - plain SDK tools):
+
+```sh
+cd android
+./build.sh
+```
+
+Output: `android/dist/aegisguard-android.apk`; install with `adb install` or by copying it to the phone.
+
+> **Known limits:** the app needs VPN consent (prompted on first run). It cannot stop apps that bypass DNS with their own DoH resolvers or hardcoded IPs - the same limits as the hosts approach on desktop. The user can always disable the VPN from Android settings.
 
 ### Uninstall and persistence
 

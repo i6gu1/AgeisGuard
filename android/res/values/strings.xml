@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AegisGuard</string>
+    <string name="tagline">درع الحماية الشامل</string>
+
+    <string name="status_running">الخدمة تعمل</string>
+    <string name="status_stopped">الخدمة متوقفة</string>
+    <string name="start_protection">تشغيل الحماية</string>
+    <string name="stop_protection">إيقاف الحماية</string>
+
+    <string name="block_site_title">حظر موقع</string>
+    <string name="domain_hint">example.com أو رابط الموقع</string>
+    <string name="block_now">احظر الآن</string>
+    <string name="duration_hint">مدة الحظر</string>
+    <string name="active_blocks">المواقع المحظورة</string>
+    <string name="no_blocks">لا يوجد حظر نشط حاليًا</string>
+
+    <string name="safe_filters">الفلاتر الآمنة</string>
+    <string name="adult_shield">درع المحتوى الإباحي</string>
+    <string name="safesearch_enforce">فرض البحث الآمن</string>
+
+    <string name="permanent">دائم</string>
+    <string name="expired">منتهي</string>
+    <string name="locked">مقفل</string>
+    <string name="remove">إزالة</string>
+    <string name="remaining_fmt">متبقي %1$s</string>
+
+    <string name="made_by">Made by the L House</string>
+    <string name="invalid_domain">نطاق غير صالح</string>
+    <string name="blocked_toast">تم حظر %1$s</string>
+    <string name="unblock_refused">الموقع مقفل بمؤقت نشط</string>
+    <string name="start_vpn_hint">شغّل الحماية أولاً حتى يسري الحظر</string>
+    <string name="notif_running">الحماية تعمل في الخلفية</string>
+
+    <string-array name="durations">
+        <item>دائم</item>
+        <item>ساعة</item>
+        <item>4 ساعات</item>
+        <item>24 ساعة</item>
+        <item>7 أيام</item>
+    </string-array>
+</resources>
